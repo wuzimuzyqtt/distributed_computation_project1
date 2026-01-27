@@ -101,7 +101,7 @@ messages and set timers, respectively. The server's address is available via
 
 Our solution to part 2 took approximately 40 lines of code.
 
-You should pass the part 2 tests; execute them with `run-tests.py --lab 0 --part
+You should pass the part 2 tests; execute them with `run-tests.py --lab 1 --part
 2`. If your implementation finishes all tests but sometimes returns incorrect
 results (because appends are executed more than once), you should continue on to
 part 3. Part 2 of this lab is just intended as a stepping stone to part 3; the
