@@ -238,9 +238,7 @@ class Reply implements Message {
 
 Our solution to part 3 took approximately 15 lines of code.
 
-You should now pass the part 3 tests; execute them with `run-tests.py --lab 0
---part 3`.
-
+You should now pass the part 3 tests; execute them with `run-tests.py --lab 1 --part 3`.
 
 ## Project Question List
 
