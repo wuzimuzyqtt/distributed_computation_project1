@@ -38,7 +38,7 @@ associates the key with a value if it does not yet exist). `Append` returns the
 Our solution to part 1 took 11 lines of code.
 
 You should pass the part 1 tests before moving on to part 2; execute them with
-`run-tests.py --lab 0 --part 1`.
+`run-tests.py --lab 1 --part 1`.
 
 **Hint:** your `KVStore` should essentially be a wrapper around a common data
 structure from the `java.util` package.
